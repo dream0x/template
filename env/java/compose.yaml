@@ -1,0 +1,10 @@
+services:
+  app:
+    container_name: app
+    image: eclipse-temurin:21
+    user: 1000:1000
+    working_dir: /home/ubuntu/app
+    volumes:
+      - ./app:/home/ubuntu/app
+    command: tail -F /dev/null
+    init: true
