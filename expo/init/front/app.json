@@ -1,9 +1,9 @@
 {
 	"expo": {
-		"version": "1.0.0",
 		"name": "expo-app",
 		"slug": "expo-app",
 		"scheme": "expo-app",
+		"version": "1.0.0",
 		"icon": "./assets/icon.png",
 		"ios": {
 			"bundleIdentifier": "com.yuio123.expo-app"
@@ -12,10 +12,16 @@
 			"package": "com.yuio123.expo-app"
 		},
 		"web": {
-			"output": "single",
-			"favicon": "./public/favicon.png"
+			"favicon": "./assets/favicon.png"
 		},
 		"userInterfaceStyle": "automatic",
+		"runtimeVersion": {
+			"policy": "appVersion"
+		},
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		},
 		"plugins": [
 			"expo-router",
 			[
@@ -25,19 +31,6 @@
 					"imageWidth": 150
 				}
 			]
-		],
-		"experiments": {
-			"typedRoutes": true,
-			"reactCompiler": true
-		},
-		"extra": {
-			"router": {},
-			"eas": {
-				"projectId": ""
-			}
-		},
-		"runtimeVersion": {
-			"policy": "appVersion"
-		}
+		]
 	}
 }

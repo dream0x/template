@@ -1,9 +1,9 @@
-import { Text, YStack } from "tamagui";
+import { Text, View } from "react-native";
 
 export default function Home() {
 	return (
-		<YStack>
+		<View>
 			<Text>home</Text>
-		</YStack>
+		</View>
 	);
 }
